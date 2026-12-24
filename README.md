@@ -6,6 +6,10 @@ I build multiplayer web games, 3D worlds in Unity, and computer vision tools. I�
 
 [LinkedIn](https://www.linkedin.com/in/yakupkaankarasay/) · [Games on itch.io](https://yakup-kaan-karasay.itch.io/) · [Play Amerikano+](https://amerikano-plus.amerikano.workers.dev/)
 
+## Technologies
+
+![Python, OpenCV, C#, Unity, JavaScript, React, Dart, Flutter, Cloudflare and Git](https://skillicons.dev/icons?i=py,opencv,cs,unity,js,react,dart,flutter,cloudflare,git)
+
 ## Selected projects
 
 ### [Amerikano+](https://amerikano-plus.amerikano.workers.dev/) · Multiplayer card game
